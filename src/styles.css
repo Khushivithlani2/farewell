@@ -1,0 +1,160 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sage: var(--sage);
+  --color-sage-deep: var(--sage-deep);
+  --color-moss: var(--moss);
+  --color-cream: var(--cream);
+  --color-kraft: var(--kraft);
+  --color-kraft-deep: var(--kraft-deep);
+  --color-brass: var(--brass);
+  --color-brass-soft: var(--brass-soft);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-hand: "Caveat", cursive;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* Botanical palette */
+  --cream: oklch(0.968 0.018 90);
+  --paper: oklch(0.985 0.012 88);
+  --kraft: oklch(0.86 0.045 78);
+  --kraft-deep: oklch(0.68 0.06 66);
+  --sage: oklch(0.74 0.05 145);
+  --sage-deep: oklch(0.5 0.06 148);
+  --moss: oklch(0.36 0.055 145);
+  --brass: oklch(0.68 0.11 78);
+  --brass-soft: oklch(0.78 0.08 82);
+  --ink: oklch(0.28 0.02 140);
+
+  --background: var(--cream);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--moss);
+  --primary-foreground: var(--cream);
+  --secondary: oklch(0.9 0.028 120);
+  --secondary-foreground: var(--moss);
+  --muted: oklch(0.93 0.02 110);
+  --muted-foreground: oklch(0.45 0.03 140);
+  --accent: var(--brass);
+  --accent-foreground: var(--cream);
+  --destructive: oklch(0.55 0.18 25);
+  --destructive-foreground: var(--cream);
+  --border: oklch(0.86 0.03 120);
+  --input: oklch(0.9 0.025 115);
+  --ring: var(--sage-deep);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* --- Botanical utility styles --- */
+
+@utility paper-texture {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(oklch(0.7 0.03 90 / 0.08) 1px, transparent 1px),
+    radial-gradient(oklch(0.6 0.04 80 / 0.05) 1px, transparent 1px);
+  background-size: 3px 3px, 7px 7px;
+  background-position: 0 0, 1px 2px;
+}
+
+@utility kraft-texture {
+  background-color: var(--kraft);
+  background-image:
+    repeating-linear-gradient(45deg, oklch(0.6 0.05 70 / 0.05) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(-45deg, oklch(0.5 0.05 60 / 0.04) 0 1px, transparent 1px 5px);
+}
+
+@utility deckle-edge {
+  --deckle: oklch(0.55 0.04 130 / 0.15);
+  filter: drop-shadow(0 1px 0 var(--deckle));
+  clip-path: polygon(
+    0% 2%, 3% 0%, 8% 1.5%, 14% 0.3%, 21% 1.2%, 29% 0%, 37% 1.5%,
+    46% 0.4%, 55% 1.3%, 64% 0%, 73% 1.2%, 82% 0.5%, 91% 1.4%, 100% 0.2%,
+    99.5% 8%, 100% 17%, 99% 27%, 100% 38%, 99% 50%, 100% 62%, 99% 74%, 100% 86%, 99.5% 96%,
+    97% 100%, 88% 99%, 78% 100%, 68% 98.7%, 58% 100%, 48% 99%, 38% 100%,
+    28% 98.8%, 18% 100%, 9% 99%, 2% 100%, 0% 94%,
+    1% 84%, 0% 72%, 1% 60%, 0% 48%, 1% 36%, 0% 24%, 1% 12%
+  );
+}
+
+/* Slow leaf sway */
+@keyframes sway {
+  0%, 100% { transform: rotate(-3deg) translateY(0); }
+  50% { transform: rotate(3deg) translateY(-4px); }
+}
+@utility sway-slow { animation: sway 7s ease-in-out infinite; transform-origin: top center; }
+@utility sway-med { animation: sway 5s ease-in-out infinite; transform-origin: top center; }
+
+@keyframes leaf-fall {
+  0% { transform: translateY(-6px) rotate(-6deg); opacity: 0.9; }
+  50% { transform: translateY(10px) rotate(6deg); opacity: 1; }
+  100% { transform: translateY(-6px) rotate(-6deg); opacity: 0.9; }
+}
+@utility leaf-fall { animation: leaf-fall 3.2s ease-in-out infinite; }
+
+@keyframes seal-pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 oklch(0.5 0.06 148 / 0.5), 0 6px 16px -6px oklch(0.3 0.04 140 / 0.5); }
+  50% { transform: scale(1.05); box-shadow: 0 0 0 14px oklch(0.5 0.06 148 / 0), 0 8px 20px -6px oklch(0.3 0.04 140 / 0.55); }
+}
+@utility seal-pulse { animation: seal-pulse 2.4s ease-in-out infinite; }
+
+@keyframes vine-grow {
+  from { stroke-dashoffset: 400; }
+  to { stroke-dashoffset: 0; }
+}
+@utility vine-grow {
+  stroke-dasharray: 400;
+  animation: vine-grow 6s ease-out forwards;
+}
