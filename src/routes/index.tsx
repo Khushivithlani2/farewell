@@ -15,20 +15,24 @@ const LETTERS: Letter[] = [
     from: "Trusha",
     tone: "sage",
     message: `Hey Habibi,
-I wasn't thinking I'll get emotional writing this but I did.
-You were just the "HR" of my friend's friend group and somewhere in these past 2 years you became one of my closest friend, a brother to me. I know how driven, curious and hardworking you are, and even though I am still mad at you for not telling me this sooner  but I still wish and pray you enjoy this new chapter of your life. Please , atleast have tya jai ne to koi chhokri pasand karje (If koi chhokri tane pasand kare to ), khali Nehal jode nai farto. Will miss your premium-quality English - hope Ireland is ready for it 
-Be your-amazing-self and have faith in God that he'll send some angels disguised as friends who will tolerate you and your English just like we do. `,
+
+I wasn't thinking I'll get emotional writing this but I did.🥹
+
+You were just the "HR" of my friend's friend group and somewhere in these past 2 years you became one of my closest friend, a brother to me. I know how driven, curious and hardworking you are, and even though I am still mad at you for not telling me this sooner 🙄 but I still wish and pray you enjoy this new chapter of your life. Please , atleast have tya jai ne to koi chhokri pasand karje (If koi chhokri tane pasand kare to 🤭), khali Nehal jode nai farto. Will miss your premium-quality English - hope Ireland is ready for it 🙃
+
+Be your-amazing-self and have faith in God that he'll send some angels disguised as friends who will tolerate you and your English just like we do. 😉
+
+Don't forget you still have to teach me how to drive 🚗`,
   },
   {
     from: "Khushi",
     tone: "cream",
     message: `
-
 Hey Dev,
 
 It's really hard to say goodbye to someone we've spent so much time with. 🥹 But you're leaving for something amazing, so all we can do is be happy for you... even though a part of us wishes we could stop you.
 
-The day you showed me your resignation and told me you were going to Ireland, it genuinely felt like the end of an era. One of my closest office friends and honestly, one of the reasons I actually like to coming to the office is leaving. that random hangout, that random car rides, lunch break (your slow eating habit), tea break i am really gonna miss all that. 🥲
+The day i showed  your resignation and you told me you were going to Ireland, it genuinely felt like the end of an era. One of my closest office friends and honestly, one of the reasons I actually like coming to the office is now leaving. that random hangout, that random car rides, lunch break (your slow eating habit), tea break i am really gonna miss all that. 🥲
 
 Mane to seriously man thayu hatu ke tari resignation reject kari dau... (and you know I actually could 😉). But sometimes we have to choose what's right over what we feel.... and I seriously hate that. 🥹
 
@@ -36,9 +40,9 @@ Tari vagar cheese paneer samosa khavani pan maja nai aavse bro. 😭 Office ni m
 
 I truly wish you all the success and happiness in this new chapter. Enjoy every moment, make unforgettable memories, meet amazing people, and have the best time in Ireland.
 
-Bas ek j vaat don't forget us... baki maru gi! 😂
+Bas ek j vaat --  don't forget us... baki maru gi! 😂
 
-Take care, bro. We'll miss you more than you know. ✈️
+Take care, Go make us proud, bro. We'll be cheering for you from here. ❤️
 
 
 `,
@@ -163,15 +167,30 @@ Ireland is getting a great person—just don't spend all your time chasing cars 
 Wishing you all the success in your studies. Hope you enjoy every moment and come back with an even better car collection!!
 And finally, when I come for my Europe tour, the least you can do is remember me and sponsor my stay for a few days 😂`,
   },
+  {
+    from: "Yom",
+    tone: "cream",
+    message: `Hey Dev Babu,
+    We've been working together on one of the most hectic projects at Crest - AIHouse - for the last 7 months. We were both working on the same tech stack, and honestly, because of your presence, I always had a little less burden on the frontend side. So, thanks for the indirect help. 😉
+    Now you've decided to leave us and head to Ireland (the place where India recently lost the T20 series 😄) to pursue your higher studies. It's definitely a huge loss for the AIHouse project and its dedicated developers, but at the same time, I'm genuinely happy for you. You're taking a big step toward a brighter future, even if it means leaving a company that's no less than an MNC. 😉😅
+    I wish you nothing but success in this new chapter of your life. May you achieve everything you've been dreaming of and make the most of this amazing opportunity.🍻
+    All the best for your future, bro! Have a safe journey, take care of yourself, and keep shining.💫
+    And yes... one person is definitely going to miss you a lot. ❤️`,
+  },
+  {
+    from: "Rashesh",
+    tone: "kraft",
+    message: `Dev, We met first for the Intarp project and from then on I am super grateful for our friendship, I could not be more proud of you and supeerrrr excited for your new journey abroad. I hope you achieve all the success and happiness in the world. Good Luck brother, May Ireland be everything you wish for and more ♥️`,
+  },
 ];
 
 const PHOTOS = [
-  { caption: "Onboarding week ‘22", image: "/image%20(5).png" },
-  { caption: "Launch day" },
-  { caption: "Retreat, Big Sur" },
-  { caption: "That whiteboard moment" },
-  { caption: "Team dinner" },
-  { caption: "Last standup" },
+  { caption: "Dumas ‘26", image: "/Image 1.jpeg" },
+  { caption: "Cafe meet", image: "/Image 2.jpeg" },
+  { caption: "Navratri special", image: "/Image 3.jpeg" },
+  { caption: "Farewell moment", image: "/Image 4.jpeg" },
+  { caption: "Foodie gang", image: "/Image 5.jpeg" },
+  { caption: "Last standup", image: "/Image 7.jpeg" },
 ];
 
 function Farewell() {

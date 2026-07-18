@@ -173,7 +173,7 @@ export function LetterWall({ letters, recipient }: { letters: Letter[]; recipien
           onClick={() => setOpenIdx(null)}
         >
           <div
-            className="relative max-h-[95vh] overflow-auto w-full max-w-2xl paper-texture rounded-sm shadow-2xl border border-kraft/60 p-8 sm:p-14 animate-in zoom-in-95 slide-in-from-bottom-4 duration-500"
+            className="relative max-h-[95vh] overflow-auto w-full max-w-4xl paper-texture rounded-sm shadow-2xl border border-kraft/60 p-8 sm:p-14 animate-in zoom-in-95 slide-in-from-bottom-4 duration-500"
             onClick={(e) => e.stopPropagation()}
           >
             <button
